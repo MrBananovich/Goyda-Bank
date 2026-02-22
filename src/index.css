@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Space+Grotesk:wght@300;400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@utility brutalist-border {
+  @apply border-2 border-white/10 hover:border-white/30 transition-colors;
+}
+
+@utility brutalist-card {
+  @apply bg-[#111] brutalist-border p-4 rounded-none;
+}
+
+@utility brutalist-input {
+  @apply bg-black border-2 border-white/10 p-2 font-mono focus:border-emerald-500 outline-none transition-all;
+}
+
+@utility brutalist-button {
+  @apply bg-white text-black font-bold py-2 px-4 hover:bg-emerald-500 transition-all active:translate-y-1 active:translate-x-1 disabled:opacity-50 disabled:cursor-not-allowed;
+}
+
+@utility terminal-text {
+  @apply font-mono text-xs uppercase tracking-widest opacity-50;
+}
+
+body {
+  @apply bg-[#0a0a0a] text-white font-sans selection:bg-emerald-500 selection:text-black;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+::-webkit-scrollbar-thumb {
+  background: #222;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #333;
+}
